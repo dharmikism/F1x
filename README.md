@@ -8,6 +8,15 @@ One person's tested solution becomes the next person's starting point, even when
 
 [Open the demo dashboard](https://fixonce.onrender.com/) · [Check API health](https://fixonce.onrender.com/api/health) · [Follow the demo](#demo-one-solution-two-laptops) · [Run locally](#run-locally)
 
+## Overview
+
+| | |
+| --- | --- |
+| **What it is** | A Chrome extension plus a FastAPI backend that stores tested fixes and surfaces them inside ChatGPT and Claude before you ask the same question again |
+| **How it works** | Problems are embedded and matched by cosine similarity against a shared SQLite library; on a miss, an LLM (Featherless) drafts a step-by-step playbook, and a failed fix is sent back with a failure note to get a new path |
+| **Stack** | Python, FastAPI, SQLite, vector search, Chrome Extension (Manifest V3), vanilla JS dashboard, Docker, Render |
+| **Status** | Hackathon project, deployed demo linked above |
+
 ## At a glance: the judging criteria
 
 | Criterion | What FixOnce delivers | Evidence in this repository |
